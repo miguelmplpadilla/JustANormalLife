@@ -107,7 +107,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 45400, y: 3800}
@@ -174,7 +174,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 1960397755372184394}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-9161962278247987408
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -415,7 +415,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 46120, y: 4120}
@@ -1061,7 +1061,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -2340351216696688564}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-8737591720784583729
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1072,7 +1072,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 44136, y: 3496}
@@ -1272,7 +1272,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -1001081154323680878}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-8586427926580539136
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1283,7 +1283,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 44328, y: 3048}
@@ -1350,7 +1350,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 4993990287352535222}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-8575222674642940222
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1460,7 +1460,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -1752557188235190434}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-8556535072790321656
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1573,7 +1573,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -2297998286470876093}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-8528556966597385182
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1863,7 +1863,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -4610912124934465385}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-8269530661333271762
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1874,7 +1874,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 39720, y: 2168}
@@ -3082,7 +3082,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -8947139239727655301}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-7526580887549192166
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3093,7 +3093,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 38872, y: 1896}
@@ -3231,7 +3231,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -3709977307097315630}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-7470853827156107821
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3883,7 +3883,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 39256, y: 1912}
@@ -3950,7 +3950,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -8269530661333271762}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-7216162564394844895
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4058,7 +4058,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 44136, y: 3960}
@@ -4537,7 +4537,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -5390497100486882214}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-6980475602524575577
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4834,7 +4834,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -6318377781000731120}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-6816488751613297103
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4964,7 +4964,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 49192, y: 3704}
@@ -5037,7 +5037,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -3272901793668903819}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-6738650584059628098
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5081,7 +5081,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 51864, y: 4744}
@@ -5148,7 +5148,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -2302987920689614142}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-6725386597922133858
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5385,7 +5385,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -3626534648641771225}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-6596690858798174638
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5731,7 +5731,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 2280650103823663066}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-6479040684577945867
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5873,7 +5873,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 8724410683789036288}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-6443895880629301487
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6445,7 +6445,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 1214782988859843251}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-6124682428068368132
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6559,7 +6559,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 8755914170025840609}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-6076810161304525437
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6768,7 +6768,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 42792, y: 2968}
@@ -6838,7 +6838,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 7614782394561668952}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-5996015333878198471
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6849,7 +6849,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 43224, y: 2104}
@@ -6919,7 +6919,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -6589253807162584296}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-5990700378789634493
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7124,7 +7124,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 8390039311968146870}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-5759065769207959646
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7219,7 +7219,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 42408, y: 2888}
@@ -7349,7 +7349,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 50600, y: 4344}
@@ -7419,7 +7419,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -1627931281502439241}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-5536883859311341250
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7580,7 +7580,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 47736, y: 4104}
@@ -7895,7 +7895,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -1752557188235190434}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-5353601398316510471
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7906,7 +7906,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 51832, y: 3928}
@@ -7973,7 +7973,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -2302987920689614142}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-5330708472293897335
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8054,7 +8054,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 0}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-5275794394564035927
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8599,7 +8599,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 43240, y: 2568}
@@ -9252,7 +9252,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 2313037482728658304}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-4572846197147895157
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9357,7 +9357,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 45896, y: 2600}
@@ -9508,7 +9508,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 45960, y: 3768}
@@ -9637,7 +9637,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -5188667650934105639}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-4427287336523966166
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10406,7 +10406,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 7047272118344589202}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-3866032179257815622
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10546,7 +10546,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 6192065423435072707}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-3823424837142486871
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10815,7 +10815,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 44936, y: 3560}
@@ -10882,7 +10882,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -9204097032362019174}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-3656950187882777547
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11376,7 +11376,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 48328, y: 3368}
@@ -11446,7 +11446,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 7360966920766446027}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-3241275490189794972
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11621,7 +11621,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -6044802426183281358}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-3028699885462305623
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11702,7 +11702,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -7402517129739694053}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-3027259060015655044
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11778,7 +11778,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 42872, y: 2440}
@@ -11845,7 +11845,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -5097425048715927199}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-2798191420953755790
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12075,7 +12075,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 46696, y: 2664}
@@ -12304,7 +12304,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 41464, y: 2280}
@@ -13132,7 +13132,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -6816488751613297103}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-2042413230354914534
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13356,7 +13356,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 45128, y: 2888}
@@ -13420,7 +13420,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 8045621784745699523}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-2008981092411855632
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13527,7 +13527,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 0}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-2004798240204098771
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13570,7 +13570,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 45896, y: 2856}
@@ -14399,7 +14399,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 40376, y: 2248}
@@ -14981,7 +14981,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 44520, y: 3512}
@@ -15048,7 +15048,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -3663664264524506723}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-1376995188398626197
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15059,7 +15059,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 52664, y: 4168}
@@ -15124,7 +15124,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 39720, y: 1784}
@@ -15829,7 +15829,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 50600, y: 3976}
@@ -15899,7 +15899,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 1486499293608281163}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-853429836102640513
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15975,7 +15975,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 43608, y: 3048}
@@ -16197,7 +16197,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -8700959897166993786}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-800759792178292965
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16602,7 +16602,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -5759065769207959646}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-623502483961356376
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16737,7 +16737,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 6192065423435072707}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-585816150946776343
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16865,7 +16865,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 50216, y: 3976}
@@ -17323,7 +17323,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 4458834757603629739}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &-293645620659861333
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17962,7 +17962,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -5022098291842172271}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19752,7 +19752,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -7193090708771650733}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &210571230675782859
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20197,7 +20197,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -3656950187882777547}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &475866230951476326
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20278,7 +20278,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 2810047009570855434}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &493148273659399891
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20654,7 +20654,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -7478986509775243733}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &664657036270935587
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20982,7 +20982,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 0}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &761848841112481588
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21160,7 +21160,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -8947139239727655301}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &853681181218252071
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21568,7 +21568,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -6318377781000731120}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &1162456837316914883
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21744,7 +21744,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -7478986509775243733}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &1214782988859843251
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21884,7 +21884,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 6800702377389473234}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &1283200549836250286
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21955,7 +21955,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 41495.344, y: 2718.3186}
@@ -22117,7 +22117,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 38488, y: 1864}
@@ -22249,7 +22249,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 8416681405393233805}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &1373037203171492871
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22260,7 +22260,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 47736, y: 3720}
@@ -22327,7 +22327,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -4744562388929520071}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &1434091273992286295
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22562,7 +22562,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 2670803288445951281}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &1486499293608281163
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22864,7 +22864,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -2030121503048838495}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &1728137200105820043
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23175,7 +23175,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 46467.445, y: 3895.217}
@@ -23345,7 +23345,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 6889941351352727925}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &2046735973664148741
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23939,7 +23939,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -6375801053002977244}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &2271971234750706587
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24269,7 +24269,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 5129240613137501902}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &2405361800545267712
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24785,7 +24785,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 47896, y: 2888}
@@ -25536,7 +25536,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 6800702377389473234}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &2949762015118849222
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25992,7 +25992,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 1073770954847433536}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &3220841511626862116
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26099,7 +26099,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 509755692388094471}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &3245946644603883997
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26357,7 +26357,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 50216, y: 4344}
@@ -26557,7 +26557,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 5831515423979763490}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &3402676962688881958
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26635,7 +26635,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -1922656408769566681}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &3425678338781193557
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27150,7 +27150,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 0}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &3667231973763455507
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27493,7 +27493,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 1434091273992286295}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &3857274226672471598
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27752,7 +27752,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 48104, y: 4120}
@@ -28044,7 +28044,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 8287759405545080632}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &4126609308894257771
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28125,7 +28125,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 456644096125305071}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &4180177687425527485
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28303,7 +28303,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 7955842978098794840}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &4254280251431546452
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29450,7 +29450,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 51848, y: 4344}
@@ -29517,7 +29517,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -2302987920689614142}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &4899950018161331442
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29924,7 +29924,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 42440, y: 2456}
@@ -29994,7 +29994,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -2972480016929967539}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &5062671376313917048
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30102,7 +30102,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 45032, y: 3976}
@@ -30169,7 +30169,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -9086358539459801691}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &5126923083199199956
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30680,7 +30680,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -5212492366999021151}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &5302624824699038226
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30691,7 +30691,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 42856, y: 3432}
@@ -30761,7 +30761,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -2040896429115183621}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &5405937944576622684
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31082,7 +31082,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 1150930763951540533}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &5491025044303389900
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31310,7 +31310,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 8416681405393233805}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &5625016514662610787
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31893,7 +31893,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -6990020090613578371}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &5849884304110321753
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31904,7 +31904,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 42392, y: 3400}
@@ -32187,7 +32187,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 8724410683789036288}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &5983436881042073827
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32268,7 +32268,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -96894826981516956}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &6020740025199180091
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32433,7 +32433,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -1001081154323680878}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &6052785117259639167
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32733,7 +32733,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 44552, y: 4008}
@@ -32800,7 +32800,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 7058683564986125469}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &6168434269608647684
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32881,7 +32881,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -818679710886725749}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &6192065423435072707
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -33681,7 +33681,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 51832, y: 3592}
@@ -33748,7 +33748,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -2302987920689614142}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &6899280376827808913
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -33791,7 +33791,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 44936, y: 3368}
@@ -34143,7 +34143,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 45016, y: 4216}
@@ -34210,7 +34210,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -9086358539459801691}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &7080268406478778536
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34286,7 +34286,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 40392, y: 1960}
@@ -34347,7 +34347,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 0}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &7106662125377550951
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34574,7 +34574,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -8935762837257547625}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &7187854645264615585
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35449,7 +35449,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -6227666682750549773}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &7824099319803499525
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35633,7 +35633,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 3667231973763455507}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &7955842978098794840
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35771,7 +35771,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 5758674515360098644}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &8023534073828327677
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35869,7 +35869,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 43960, y: 3048}
@@ -35937,7 +35937,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 309fe091bdea4b444a75075aa8bbcd3f, type: 3}
-  m_Name: Diapositive
+  m_Name: DIAPOSITIVA
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 45352, y: 3576}
@@ -36772,7 +36772,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: de84db118aac4704ba6daa4a17da9dcb, type: 3}
-  m_Name: Game
+  m_Name: GAME
   m_EditorClassIdentifier: 
   graph: {fileID: 11400000}
   position: {x: 42440, y: 2088}
@@ -36839,7 +36839,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 5003219448192849370}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &8716215586877536509
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37206,7 +37206,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: -623502483961356376}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &8947323287765188190
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37287,7 +37287,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 6623066135851049442}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &9009958056153467205
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37368,7 +37368,7 @@ MonoBehaviour:
     soundName: 
     loop: 0
   decisionDerecha: {fileID: 3667231973763455507}
-  id: 
+  prefabGame: {fileID: 0}
 --- !u!114 &9017344558791481415
 MonoBehaviour:
   m_ObjectHideFlags: 0
