@@ -33,6 +33,11 @@ public class NewSceneController : MonoBehaviour
     public Image imageForeground;
     
     public GameObject animationPanel;
+    
+    public GameObject descriptionPanel;
+    public TextMeshProUGUI descriptionText;
+
+    public GameObject defaultGamePrefab;
 
     public TextMeshProUGUI textCard;
     public TextMeshProUGUI textLeft;
@@ -335,6 +340,14 @@ public class NewSceneController : MonoBehaviour
     {
         FadeOutForeground();
         
+        nextPassageKey = diapositiveNode.decisionIzquierda != null ? diapositiveNode.decisionIzquierda : firstPassageNode;
+        
+        if (diapositiveNode.diapositivaES == null && diapositiveNode.diapositivaEN == null)
+        {
+            SetDescription(diapositiveNode.GetDescriptionNode());
+            return;
+        }
+        
         imageDiapositiva.transform.parent.gameObject.SetActive(true);
 
         Sprite diapositiva = diapositiveNode.diapositivaEN;
@@ -345,8 +358,6 @@ public class NewSceneController : MonoBehaviour
         imageDiapositiva.sprite = diapositiva != null
             ? diapositiva
             : GetSprite("Kojima_Quieres");
-
-        nextPassageKey = diapositiveNode.decisionIzquierda != null ? diapositiveNode.decisionIzquierda : firstPassageNode;
     }
 
     private Sprite GetSprite(string nameSprite)
@@ -386,12 +397,30 @@ public class NewSceneController : MonoBehaviour
             callback?.Invoke();
         });
     }
+    
+    public void HideDescription(Action callback = null)
+    {
+        FadeInForeground(() =>
+        {
+            descriptionPanel.transform.parent.gameObject.SetActive(false);
+        
+            callback?.Invoke();
+        });
+    }
 
     public void EndAnimation()
     {
         HideAnimation(() =>
         {
             Destroy(animationPanel.transform.GetChild(0).gameObject);
+            SetScene(nextPassageKey);
+        });
+    }
+
+    public void EndDescription()
+    {
+        HideDescription(() =>
+        {
             SetScene(nextPassageKey);
         });
     }
@@ -481,6 +510,12 @@ public class NewSceneController : MonoBehaviour
     {
         nextPassageKey = animationNode.decisionIzquierda != null ? animationNode.decisionIzquierda : firstPassageNode;
         
+        if (animationNode.animacionES == null && animationNode.animacionEN == null)
+        {
+            SetDescription(animationNode.GetDescriptionNode());
+            return;
+        }
+        
         animationPanel.transform.parent.gameObject.SetActive(true);
         
         GameObject animation = animationNode.animacionEN;
@@ -492,6 +527,12 @@ public class NewSceneController : MonoBehaviour
             animationPanel.transform).transform.localPosition = Vector3.zero;
         
         FadeOutForeground();
+    }
+
+    private void SetDescription(DescriptionNode descriptionNode)
+    {
+        descriptionPanel.transform.parent.gameObject.SetActive(true);
+        descriptionText.text = descriptionNode.description;
     }
 
     private GameObject GetPrefab(string namePrefab)
@@ -515,6 +556,7 @@ public class NewSceneController : MonoBehaviour
 
     private void SetGame(GameNode gameNode)
     {
+        GameObject prefabGame = gameNode.prefabGame;
         if (gameNode.decisionIzquierda != null || gameNode.decisionDerecha != null)
         {
             if (gameNode.decisionIzquierda != null && gameNode.decisionDerecha != null)
@@ -528,15 +570,14 @@ public class NewSceneController : MonoBehaviour
 
                 if (gameNode.prefabGame == null)
                 {
-                    EndGame();
-                    return;
+                    prefabGame = defaultGamePrefab;
                 }
             }
         }
         else
             nextPassageKey = firstPassageNode;
 
-        MinigamesHandler.instance.StartMinigame(gameNode.prefabGame);
+        MinigamesHandler.instance.StartMinigame(prefabGame, gameNode.GetDescriptionNode().description);
         canvasCard.SetActive(false);
         camera.SetActive(false);
         

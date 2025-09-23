@@ -28,6 +28,18 @@ public class PassageNode : Node
 		if (to.fieldName == "passageEntrance" && from.fieldName == "decisionIzquierda")
 			fromNode.decisionIzquierda = toNode;
 	}
+    
+	public DescriptionNode GetDescriptionNode()
+	{
+		NodePort descriptionPort = GetPort("description");
+		if (descriptionPort != null)
+		{
+			return descriptionPort.GetConnections()[0].node as DescriptionNode;
+		}
+		
+		Debug.Log("No port found for 'description'.");
+		return null;
+	}
 
 	public override void OnRemoveConnection(NodePort port)
 	{

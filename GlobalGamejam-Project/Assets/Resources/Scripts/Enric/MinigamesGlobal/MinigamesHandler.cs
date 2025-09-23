@@ -15,11 +15,13 @@ public class MinigamesHandler : MonoBehaviour
         instance = this;
     }
 
-    public void StartMinigame(GameObject gameToSpawn)
+    public void StartMinigame(GameObject gameToSpawn, string description)
     {
         if (gameToSpawn == null) gameToSpawn = defaultGame;
         
         currentGame = Instantiate(gameToSpawn, minigameParent);
+        
+        currentGame.GetComponent<DefaultGameController>().SetDescriptionText(description);
     }
 
     public void EndMinigame()

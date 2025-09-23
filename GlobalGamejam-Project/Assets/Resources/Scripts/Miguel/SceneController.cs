@@ -130,8 +130,6 @@ public class SceneController : MonoBehaviour
         string[] info = passage.text.Split("\n\n");
 
         Card card = new Card();
-
-        Debug.Log(passage.text);
     
         JsonUtility.FromJsonOverwrite(info[0].Replace("\n", "").Replace("\t", ""), card);
 

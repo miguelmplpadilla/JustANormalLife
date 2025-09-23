@@ -27,7 +27,7 @@ public class Baby : MonoBehaviour
 
     private void Update()
     {
-        if(isThrown && rb.velocity.magnitude <= 0.5f)
+        if(isThrown && rb.linearVelocity.magnitude <= 0.5f)
         {
             isThrown = false;
             MinigamesHandler.instance.EndMinigame();
